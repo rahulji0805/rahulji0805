@@ -1,112 +1,132 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
+    <img src="assets/hero-light.webp" width="100%" alt="MonoCarta mapping the word rahul in 3D: a camera moves past the letters, points appear, and the finished map reads rahul.">
+  </picture>
+  <br>
+  <sub>A real <a href="https://github.com/rahulji0805/MonoCarta">MonoCarta</a> map, built from a <a href="hero">rendered video</a> of the letters. It got no depth and no camera poses.</sub>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12&height=300&section=header&text=Rahul%20Bhukal&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=GPU%20%C2%B7%20Computer%20Vision%20%C2%B7%203D%20Vision%20%C2%B7%20Edge%20AI&descSize=20&descAlignY=60" width="100%" alt="Rahul Bhukal"/>
+<h1 align="center">Rahul Bhukal</h1>
 
-<a href="https://github.com/rahulji0805">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=760&height=50&lines=AI+Systems+%7C+Computer+Vision+%7C+Edge+Intelligence;I+write+CUDA+to+make+vision+fast+%E2%9A%A1;988x+ray+tracer+speedup+on+the+GPU;Building+toward+3D+Gaussian+Splatting;Open+to+remote+research+internships" alt="Typing SVG"/>
-</a>
+<p align="center">
+  I write CUDA and computer vision code, mostly for turning images into 3D and doing it fast.<br>
+  Third-year ECE at DCRUST Murthal. Computer Vision Intern at Tata Communications, summer 2026.<br>
+  AWS Certified AI Practitioner.
+</p>
 
-<br/>
+<p align="center">
+  <a href="mailto:bhukalrahul9745@gmail.com">Email</a> &nbsp;&nbsp;
+  <a href="https://linkedin.com/in/rahul-bhukal">LinkedIn</a> &nbsp;&nbsp;
+  <b>Open to GPU and computer vision internships and remote contracts</b>
+</p>
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhukalrahul9745@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rahul-bhukal)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahulji0805)
-
-</div>
-
----
-
-I build systems that see: real-time detection pipelines, vision-based monitoring, and AI that runs at the edge, not just in the cloud. I write CUDA to make them fast. ECE undergrad at DCRUST Murthal.
-
-```text
-          .+------+---------+
-        .' |    .'|       .'|        rahul@gpu:~$ ./whoami
-       +---+--+'  |     .'  |        > GPU programmer | CV / 3D vision | edge AI
-       |   |  |   |   +-----+
-       |  ,+--+---+   |     |        rahul@gpu:~$ ./ray_tracer --res 4k --arch sm_89
-       |.'    | .'    |     |        > 988x kernel speedup | 370+ FPS | < 3 ms
-       +------+'      +-----+
-                                     rahul@gpu:~$ ./status
-                                     > open to remote research internships
-```
-## 🛠 Tech Stack
+<br>
 
 <table>
   <tr>
-    <td><b>GPU / HPC</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/CUDA_C++-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Thrust-76B900?style=for-the-badge&logoColor=white"/>
-      <img src="https://img.shields.io/badge/OpenMP-555555?style=for-the-badge&logoColor=white"/>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rahulji0805/MonoCarta"><img src="assets/monocarta.webp" width="100%" alt="A phone video of a desk becoming a 3D point cloud"></a>
+      <h3><a href="https://github.com/rahulji0805/MonoCarta">MonoCarta</a></h3>
+      One ordinary camera in, a 3D map out. Monocular SLAM with my own tracking, bundle adjustment and loop closure. <b>1.2 cm</b> error on TUM <code>fr2_desk</code>.
+      <br><br><sub>Python, CUDA, OpenCV, ALIKED + LightGlue</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rahulji0805/RayTracerCUDA"><img src="assets/raytracer.webp" width="100%" alt="Camera circling a ray-traced scene of 168 spheres on a checkerboard"></a>
+      <h3><a href="https://github.com/rahulji0805/RayTracerCUDA">RayTracerCUDA</a></h3>
+      One CUDA thread per pixel. <b>370+ FPS</b> live at 720p on a laptop RTX 4060, and <b>988x</b> faster than the OpenMP CPU version at 4K (kernel time only).
+      <br><br><sub>CUDA C++, OpenMP, Win32</sub>
     </td>
   </tr>
   <tr>
-    <td><b>Vision & AI</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-      <img src="https://img.shields.io/badge/YOLOv8-111111?style=for-the-badge&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+    <td valign="top">
+      <a href="https://github.com/rahulji0805/bodymaps-ct-inference-demo"><img src="assets/bodymaps.webp" width="100%" alt="Organs being highlighted one by one on an abdominal CT slice"></a>
+      <h3><a href="https://github.com/rahulji0805/bodymaps-ct-inference-demo">BodyMaps CT demo</a></h3>
+      Upload an abdominal CT scan in the browser and get <b>9 organs</b> segmented on the GPU by the SuPreM model.
+      <br><br><sub>FastAPI, React, Docker</sub>
     </td>
-  </tr>
-  <tr>
-    <td><b>Data & ML</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Systems & Cloud</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-      <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
+    <td valign="top">
+      <a href="https://github.com/rahulji0805/MoonVision-AI"><img src="assets/moonvision.webp" width="100%" alt="Dashboard raising an alarm when a person steps into the restricted zone"></a>
+      <h3><a href="https://github.com/rahulji0805/MoonVision-AI">MoonVision AI</a></h3>
+      Watches a live camera and raises an alarm when someone stays in a restricted zone for <b>5 seconds</b>. Saves a screenshot and logs every alert.
+      <br><br><sub>YOLOv8, OpenCV, FastAPI, React, Socket.IO</sub>
     </td>
   </tr>
 </table>
 
-
----
-
-## 🚀 Featured Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| **CUDA Ray Tracer** | Python/numba ray tracer ported to native CUDA C++. **988x** kernel-only speedup at 4K, live Win32 demo at 370+ FPS | `CUDA C++` `nvcc` |
-| **MoonVision AI** | YOLOv8 intrusion detection: restricted zones, alarm, auto-screenshots, live dashboard | `YOLOv8` `React` `Socket.IO` `SQLite` |
-| **SadakSaathi** | Road-damage detection for smart infrastructure. Pothole model at **mAP50 0.82**, exported to TFLite for on-device Android | `YOLOv8` `TFLite` `Firebase` |
-
----
-
-## 📡 Currently Exploring
+### Tech stack
 
 <table>
   <tr>
-    <td valign="middle" width="55%">
-
-- **3D vision:** multi-view geometry → COLMAP → 3D Gaussian Splatting, with a CUDA deep-dive into the rasterizer
-- **Edge deployment:** shrinking models that actually survive real hardware. Less notebook, more production.
-
-    </td>
-    <td align="center" width="45%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulji0805&layout=compact&custom_title=Most%20Used%20Languages&card_width=340&hide_border=true&bg_color=0d1117&title_color=00F0FF&text_color=c9d1d9" alt="Most used languages"/>
-    </td>
+    <td><b>GPU</b></td>
+    <td><img src="assets/icons/cuda.svg" width="16" height="16" alt=""> CUDA C++ &nbsp;&nbsp;&nbsp;
+      <img src="assets/icons/cpp.svg" width="16" height="16" alt=""> C++17 &nbsp;&nbsp;&nbsp;
+      <img src="assets/icons/cmake.svg" width="16" height="16" alt=""> CMake &nbsp;&nbsp;&nbsp;
+      Thrust &nbsp;&nbsp;&nbsp;
+      OpenMP</td>
+  </tr>
+  <tr>
+    <td><b>Vision</b></td>
+    <td><img src="assets/icons/opencv.svg" width="16" height="16" alt=""> OpenCV &nbsp;&nbsp;&nbsp;
+      <img src="assets/icons/pytorch.svg" width="16" height="16" alt=""> PyTorch &nbsp;&nbsp;&nbsp;
+      <img src="assets/icons/yolo.svg" width="16" height="16" alt=""> YOLOv8 &nbsp;&nbsp;&nbsp;
+      <img src="assets/icons/mediapipe.svg" width="16" height="16" alt=""> MediaPipe</td>
+  </tr>
+  <tr>
+    <td><b>ML and data</b></td>
+    <td><img src="assets/icons/python.svg" width="16" height="16" alt=""> Python &nbsp;&nbsp;&nbsp;
+      <img src="assets/icons/numpy.svg" width="16" height="16" alt=""> NumPy &nbsp;&nbsp;&nbsp;
+      <img src="assets/icons/sklearn.svg" width="16" height="16" alt=""> scikit-learn</td>
+  </tr>
+  <tr>
+    <td><b>Shipping</b></td>
+    <td><img src="assets/icons/docker.svg" width="16" height="16" alt=""> Docker &nbsp;&nbsp;&nbsp;
+      <img src="assets/icons/fastapi.svg" width="16" height="16" alt=""> FastAPI &nbsp;&nbsp;&nbsp;
+      <img src="assets/icons/react.svg" width="16" height="16" alt=""> React &nbsp;&nbsp;&nbsp;
+      <img src="assets/icons/linux.svg" width="16" height="16" alt=""> Linux &nbsp;&nbsp;&nbsp;
+      <img src="assets/icons/git.svg" width="16" height="16" alt=""> Git &nbsp;&nbsp;&nbsp;
+      AWS</td>
   </tr>
 </table>
 
----
+### Open source
 
-<div align="center">
+- **gprMax** (radar simulation on CPU and GPU): [CPU socket count now parsed correctly on non-English systems](https://github.com/rahulji0805/gprMax/tree/fix/lscpu-locale)
+- **OpenVINO** (Intel's inference toolkit): [output port handling for multi-output custom GPU layers](https://github.com/rahulji0805/openvino/tree/fix/gpu-custom-layer-output-port)
 
-<sub><i><b>Understand the system before you optimize it. Build things that actually run.</b></i></sub>
+<details>
+<summary><b>All repositories</b></summary>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer" width="100%" alt=""/>
+| GPU and 3D | |
+|---|---|
+| [MonoCarta](https://github.com/rahulji0805/MonoCarta) | 3D maps and camera path from a single video |
+| [RayTracerCUDA](https://github.com/rahulji0805/RayTracerCUDA) | Real-time ray tracer in CUDA C++ |
+| [cuda-image-processor](https://github.com/rahulji0805/cuda-image-processor) | Batch grayscale and Sobel edges, using shared-memory tiling |
 
-</div>
+| Computer vision | |
+|---|---|
+| [MoonVision-AI](https://github.com/rahulji0805/MoonVision-AI) | YOLOv8 intrusion alerts for restricted zones, with a live dashboard |
+| [bodymaps-ct-inference-demo](https://github.com/rahulji0805/bodymaps-ct-inference-demo) | Organ segmentation on CT scans, in the browser |
+| [Visual-Cognitive-Load-and-Attention-Estimation](https://github.com/rahulji0805/Visual-Cognitive-Load-and-Attention-Estimation) | Attention level from blinks, gaze and head movement |
+| [Automated_Quality_Inspection_System](https://github.com/rahulji0805/Automated_Quality_Inspection_System) | Finds defective gears with OpenCV |
+| [Real-Time-Monocular-Vision-Pipeline](https://github.com/rahulji0805/Real-Time-Monocular-Vision-Pipeline) | Modular webcam filters and edge detection |
+
+| AI, robotics and apps | |
+|---|---|
+| [The-AI-Authority-Effect](https://github.com/rahulji0805/The-AI-Authority-Effect) | Platform for a planned study: do people follow the AI or the manager? |
+| [shl-agent](https://github.com/rahulji0805/shl-agent) | Chat agent that recommends hiring assessments |
+| [Autonomous_Robot_Navigation](https://github.com/rahulji0805/Autonomous_Robot_Navigation) | A* path planning around obstacles |
+| [student_management_system](https://github.com/rahulji0805/student_management_system) | Django attendance and records, with role-based access |
+| [storyspark](https://github.com/rahulji0805/storyspark) | Journaling app with streaks and a year heatmap |
+
+| Security | |
+|---|---|
+| [drone-ids](https://github.com/rahulji0805/drone-ids) | Onboard intrusion detection for drones |
+| [AI-BUILDATHON-HONEYPOT](https://github.com/rahulji0805/AI-BUILDATHON-HONEYPOT) | Agent that keeps scammers talking and collects evidence |
+| [Security-Log-Analyzer](https://github.com/rahulji0805/Security-Log-Analyzer) | Flags brute-force logins in auth logs |
+| [cloud-security-monitoring](https://github.com/rahulji0805/cloud-security-monitoring) | AWS hardening and monitoring design |
+| [Threat-Detection-Hardening-Monitoring](https://github.com/rahulji0805/Cybersecurity-Infrastructure_Threat-Detection-Hardening-Monitoring) | Defensive infrastructure design notes |
+| [Human-Centric-Cybersecurity-Exploration](https://github.com/rahulji0805/Human-Centric-Cybersecurity-Exploration) | Notes on human behaviour in security decisions |
+
+</details>
+

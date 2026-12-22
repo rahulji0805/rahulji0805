@@ -1,0 +1,13 @@
+# The camera is virtual, so its calibration is exact.
+source:
+  type: video
+  path: rahul.mp4
+camera_source: calibrated
+camera:
+  fx: 640
+  fy: 640
+  cx: 479.5
+  cy: 269.5
+  width: 960
+  height: 540
+  dist_coeffs: []
