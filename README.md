@@ -11,7 +11,6 @@
 
 <p align="center">
   I write CUDA and computer vision code, mostly for turning images into 3D and doing it fast.<br>
-  Third-year ECE at DCRUST Murthal. Computer Vision Intern at Tata Communications, summer 2026.<br>
   AWS Certified AI Practitioner.
 </p>
 
